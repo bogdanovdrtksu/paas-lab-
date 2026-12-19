@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-    return "Hello, PaaS! Лабораторная работа №2. Студент: Богданов"
+    return "Hello, PaaS! Лабораторная работа №2. Студент: Богданов Д.Р."
 
 if __name__ == "__main__":
     app.run()
